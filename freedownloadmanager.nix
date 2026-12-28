@@ -29,11 +29,11 @@
 
 stdenv.mkDerivation rec {
   pname = "freedownloadmanager";
-  version = "6.37.0.7199";
+  version = "6.38.0.7290";
 
   src = fetchurl {
     url = "https://files2.freedownloadmanager.org/6/latest/freedownloadmanager.deb";
-    hash = "sha256-cxPrK6cJbfULF1GQSQJN9wL57vCTOJ22C8Y6Z1O4+mA=";
+    hash = "sha256-CTsmuqky5DtJjsdo3A5sLpsa7jJ9EgByJbdjs1yMHGo=";
   };
 
   unpackPhase = "dpkg-deb -x $src .";
